@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Authentic Grading Authority</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+</head>
+<body class="theme">
+  <div class="announce" id="announce">
+    <div class="container">
+      <strong>First Submission? Grade 5 Cards for $50</strong>
+      <a href="{{ url_for('submit_view') }}" class="btn btn-ann">Start Submission</a>
+    </div>
+  </div>
+
+  <header class="navbar">
+    <div class="container nav-wrap">
+      <a class="brand" href="{{ url_for('home') }}"><span class="logo-hex">AGA</span> Authentic Grading Authority</a>
+      <nav class="links">
+        <a href="{{ url_for('lookup_view') }}">Order Status</a>
+        <a href="{{ url_for('lookup_view') }}">Certification Lookup</a>
+        <a href="{{ url_for('pricing') }}">Pricing</a>
+        <a href="{{ url_for('submit_view') }}">How To Submit</a>
+        <a href="{{ url_for('pricing') }}">Monthly Specials</a>
+      </nav>
+      <div class="auth">
+        <a class="btn btn-ghost sm" href="{{ url_for('submit_view') }}">Login</a>
+        <a class="btn btn-primary sm" href="{{ url_for('submit_view') }}">Register</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+
+  <footer class="footer">
+    <div class="container foot-wrap">
+      <div>© 2025 AGA — agagrading.com</div>
+      <div class="foot-links">
+        <a href="{{ url_for('pricing') }}">Pricing</a>
+        <a href="{{ url_for('pop_report_view') }}">Pop Report</a>
+        <a href="{{ url_for('registry_view') }}">Registry</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
